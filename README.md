@@ -65,3 +65,19 @@ Nút **Import JSON** cũng nhận trực tiếp định dạng dạng `[{ title,
 - **Lưu tiến độ**: đáp án lưu theo `categoryId` → `question.id` → *index trong options gốc*,
   nên đảo đề xong tiến độ vẫn đúng. Khóa localStorage: `quiz:answers`, `quiz:seeds`, `quiz:index`, `quiz:custom`, `quiz:theme`.
 - **Đổi bộ đề mặc định**: sửa import `@/data/java-quizzes.json` trong `components/QuizApp.tsx`.
+
+## Deploy lên GitHub Pages (GitHub Actions)
+
+1. Tạo repo trên GitHub rồi push code lên nhánh `main`:
+   ```bash
+   git init && git add . && git commit -m "init"
+   git branch -M main
+   git remote add origin https://github.com/<user>/<repo>.git
+   git push -u origin main
+   ```
+2. Vào **Settings → Pages → Build and deployment → Source** chọn **GitHub Actions**.
+3. Mỗi lần push lên `main`, workflow `.github/workflows/deploy.yml` sẽ tự build và deploy.
+   Site có địa chỉ `https://<user>.github.io/<repo>/`.
+
+Ghi chú: app là site tĩnh (`output: "export"`), dữ liệu và tiến độ nằm ở trình duyệt (localStorage).
+Nếu repo tên `<user>.github.io` hoặc dùng custom domain, xóa biến `BASE_PATH` trong workflow.
