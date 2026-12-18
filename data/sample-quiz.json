@@ -1,0 +1,48 @@
+[
+  {
+    "categoryId": "cat-1",
+    "categoryName": "Chuyên đề 1: Kiến thức cơ bản",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Thủ đô của Việt Nam là gì?",
+        "options": ["Hà Nội", "Đà Nẵng", "Huế", "TP. Hồ Chí Minh"],
+        "correctAnswer": 0,
+        "explanation": "Hà Nội là thủ đô của nước Cộng hòa Xã hội Chủ nghĩa Việt Nam."
+      },
+      {
+        "id": 2,
+        "question": "2 + 2 * 3 bằng bao nhiêu?",
+        "options": ["12", "8", "10", "6"],
+        "correctAnswer": 1,
+        "explanation": "Phép nhân được tính trước phép cộng: 2 * 3 = 6, rồi 2 + 6 = 8."
+      },
+      {
+        "id": 3,
+        "question": "Câu này không có giải thích. Java là ngôn ngữ biên dịch ra loại mã nào trước khi chạy trên JVM?",
+        "options": ["Machine code", "Bytecode", "Assembly", "Source code"],
+        "correctAnswer": 1
+      }
+    ]
+  },
+  {
+    "categoryId": "cat-2",
+    "categoryName": "Chuyên đề 2: Lập trình",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Kết quả của đoạn code sau là gì?\n\nint x = 5;\nSystem.out.println(x++ + ++x);",
+        "options": ["10", "11", "12", "13"],
+        "correctAnswer": 2,
+        "explanation": "x++ trả về 5 (x thành 6), ++x làm x thành 7 và trả về 7. 5 + 7 = 12."
+      },
+      {
+        "id": 2,
+        "question": "Từ khóa nào dùng để khai báo hằng số trong Java?",
+        "options": ["const", "static", "final", "constant"],
+        "correctAnswer": 2,
+        "explanation": "Dùng final để biến không thể gán lại giá trị sau khi khởi tạo."
+      }
+    ]
+  }
+]

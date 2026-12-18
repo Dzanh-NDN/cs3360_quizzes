@@ -1,0 +1,2882 @@
+[
+  {
+    "categoryId": "quiz-1-ch1",
+    "categoryName": "Quiz 1 (Chapter 1)",
+    "questions": [
+      {
+        "id": 1,
+        "question": "You use an  import  statement when you want to access a built-in Java class that is contained in a group of classes called a ____.",
+        "options": [
+          "GUI",
+          "JImport",
+          "JGroup",
+          "package"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 2,
+        "question": "If an object's methods are well written, the user can be unaware of the low-level details of how the methods are executed, and the user must simply understand the interface or interaction between the method and the object.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 3,
+        "question": "Computer equipment is a set of instructions for a computer to carry out certain operations.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 4,
+        "question": "In programming, named computer memory locations are called ____ because they hold values that might vary.",
+        "options": [
+          "variables",
+          "strings",
+          "addresses",
+          "constants"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 5,
+        "question": "A program written in ____ is the most basic circuitry-level language.",
+        "options": [
+          "C",
+          "machine language",
+          "BASIC",
+          "Java"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 6,
+        "question": "Which of the following supports character or text output to a computer screen?",
+        "options": [
+          "Console applications",
+          "Write once, run anywhere (WORA)",
+          "Java Virtual Machine (JVM)",
+          "W indowed applications"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 7,
+        "question": "Every programming language has a set of reserved names to perform certain tasks. What are these reserved names called?",
+        "options": [
+          "Syntax",
+          "Program statements",
+          "Keywords",
+          "Commands"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 8,
+        "question": "Every programming language has its own ____ that specifies how language elements are combined correctly to produce usable statements.",
+        "options": [
+          "keyword",
+          "syntax",
+          "program statement",
+          "command"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 9,
+        "question": "You must use the Java interpreter to translate bytecode into executable statements before running a Java application.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 10,
+        "question": "Line comments start with ____.",
+        "options": [
+          "a forward slash and an asterisk",
+          "two forward slashes",
+          "a forward slash and two asterisks",
+          "a percent sign"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 11,
+        "question": "Logic errors are easily detected when the program is compiled.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 12,
+        "question": "Although not a requirement, it is a Java standard that class identifiers begin with an uppercase letter and use other uppercase letters to improve readability.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 13,
+        "question": "____ comments are a special case of block comments that are used to generate documentation.",
+        "options": [
+          "Multiline",
+          "JDoc",
+          "Javadoc",
+          "Single- line"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 14,
+        "question": "A class named  first  is different from a class named  FIRST because ____.",
+        "options": [
+          "first and FIRST are different literal strings",
+          "Java is case sensitive",
+          "Java is case insensitive",
+          "it is confusing to have two names that look the same"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 15,
+        "question": "Using the void keyword in the main() method header indicates that a value will be returned by the main() method.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 17,
+        "question": "You execute an application and receive the error message Exception in thread 'main' java.lang.NoClassDefFoundError. This is probably because:",
+        "options": [
+          "the Javadoc is incorrect.",
+          "the object is missing from the class.",
+          "the class name is lengthy.",
+          "the class path is incorrect ."
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 18,
+        "question": "Consider an example where there is a class called  Vehicle and the classes such as a car, bus, or train share the properties of the Vehicle class—that is, they all are used for transportation. Which of the following features or concepts of object-oriented programming is exemplified here?",
+        "options": [
+          "Debugging",
+          "Encapsulation",
+          "Polymorphism",
+          "Inheritance"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 20,
+        "question": "The ____ is also called the Java class library; it contains information about how to use every prewritten Java class, including lists of all the methods you can use with the classes.",
+        "options": [
+          "Java package",
+          "Java SDK",
+          "Java API",
+          "Java interface"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 21,
+        "question": "When you run a Java application using the ____ command, do not add the .class extension to the filename.",
+        "options": [
+          "static",
+          "output",
+          "java",
+          "class"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 22,
+        "question": "____ is the process a compiler uses to divide your source code into meaningful portions; the message means that the compiler was in the process of analyzing the code when the end of the file was encountered prematurely.",
+        "options": [
+          "Compiling",
+          "Running",
+          "Parsing",
+          "Debugging"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 24,
+        "question": "Locating and repairing all syntax errors is part of the process of ____ a program.",
+        "options": [
+          "debugging",
+          "compiling",
+          "executing",
+          "interpreting"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 25,
+        "question": "_ ___ describes the feature of languages that allows the same word to be interpreted correctly in different situations based on the context.",
+        "options": [
+          "Polymorphism",
+          "Inheritance",
+          "Encapsulation",
+          "Insulation"
+        ],
+        "correctAnswer": 0
+      }
+    ]
+  },
+  {
+    "categoryId": "quiz-2-ch2",
+    "categoryName": "Quiz 2 (Chapter 2)",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Each primitive type in Java has a corresponding class contained in the java.lang package. These classes are called _____ classes.",
+        "options": [
+          "primitive",
+          "show",
+          "case",
+          "type-wrapper"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 2,
+        "question": "Multiplication, division, and remainder always take place after addition or subtraction in an expression.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 3,
+        "question": "A dialog box that displays the options Yes, No, and Cancel can be created using the _____ method in the JOptionPane class.",
+        "options": [
+          "ConfirmDialog()",
+          "JOptionDialog()",
+          "showDialog()",
+          "showConfirmDialog()"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 4,
+        "question": "Suppose there are two variables x and y , where x holds the value 10 and y holds the value 20.\nWhich of the following pieces of code switches the variable values such that x holds the value 20 and y holds the value 10?",
+        "options": [
+          "int x = 10, y = 20, z;\nz = x;\nx = y;\ny = z;",
+          "int x = 10, y = 20, z;\nz = y;\nx = y;\ny = z;",
+          "int x = 10, y = 20;\ny = x;\nx = z;\nz = y;",
+          "int x = 10, y = 20;\nx = y;\ny = x;"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 5,
+        "question": "The percent sign is the _____ operator.",
+        "options": [
+          "remaining",
+          "integer division",
+          "percentage",
+          "remainder"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 6,
+        "question": "A prompt is a message displayed for the user that describes and requests input.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 7,
+        "question": "The int data type is the most commonly used integer type.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 8,
+        "question": "The next() method reads all data up to the Enter key character.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 9,
+        "question": "You can store any character, including nonprinting characters such as a backspace or a tab, in a(n) _____ variable.",
+        "options": [
+          "boolean",
+          "char",
+          "set",
+          "int"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 10,
+        "question": "A(n) _____ data type holds smaller values.",
+        "options": [
+          "long",
+          "int",
+          "short",
+          "double"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 11,
+        "question": "_____ refers to the order in which values are used with operators.",
+        "options": [
+          "Floating",
+          "Declaration",
+          "Associativity",
+          "Initialization"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 12,
+        "question": "A(n) _____ operator compares two items and the result has a Boolean value.",
+        "options": [
+          "remainder",
+          "unary",
+          "relational",
+          "complex"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 13,
+        "question": "The _____ is the type to which all operands in an expression are converted so that they are compatible with each other.",
+        "options": [
+          "numbered type",
+          "unifying type",
+          "data type",
+          "primitive type"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 14,
+        "question": "Java’s eight data types are called _____ because they are simple and uncomplicated.",
+        "options": [
+          "string",
+          "primitive",
+          "reference",
+          "unifying"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 15,
+        "question": "Which statement declares a constant named SALESAMT with a value of 20.99?",
+        "options": [
+          "final SALESAMT = 20.99;",
+          "final double SALESAMT (20.99);",
+          "final double SALESAMT = 20.99;",
+          "double SALESAMT = 20.99;"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 16,
+        "question": "You can create a confirm dialog box with five arguments.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 17,
+        "question": "In Java, you use variables of type _____ to store integers or whole numbers.",
+        "options": [
+          "var",
+          "num",
+          "int",
+          "double"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 18,
+        "question": "A data item is _____ when its value cannot be changed while a program is running.",
+        "options": [
+          "literal",
+          "primitive",
+          "constant",
+          "variable"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 19,
+        "question": "Which of the following pieces of code executes correctly?",
+        "options": [
+          "public static void main(String[] args)\n{\nString subject;\nint grade;\nSystem.out.print(\"Please enter your grade \");\ngrade = inputDevice.nextInt();\ninputDevice.nextLine();\nSystem.out.print(\"Please enter your subject \");\nsubject = inputDevice.nextLine();\nSystem.out.println(\"Your subject is \" + subject + \" and you got \" + grade + \" grade.\");\n}",
+          "public static void main(String[] args)\n{\nString subject;\nint grade;\nScanner inputDevice = new Scanner(System.in);\nSystem.out.print(\"Please enter your grade \");\ngrade = inputDevice.nextInt();\ninputDevice.nextLine();\nSystem.out.print(\"Please enter your subject \");\nSystem.out.println(\"Your subject is \" + subject + \" and you got \" + grade + \" grade.\");\n}",
+          "public static void main(String[] args)\n{\nString subject;\nint grade;\nScanner inputDevice = new Scanner(System.in);\nSystem.out.print(\"Please enter your grade \");\ngrade = inputDevice.nextInt();\nSystem.out.print(\"Please enter your subject \");\nsubject = inputDevice.nextLine();\nSystem.out.println(\"Your subject is \" + subject + \" and you got \" + grade + \" grade.\");\n}",
+          "public static void main(String[] args)\n{\nString subject;\nint grade;\nScanner inputDevice = new Scanner(System.in);\nSystem.out.print(\"Please enter your grade \");\ngrade = inputDevice.nextInt();\ninputDevice.nextLine();\nSystem.out.print(\"Please enter your subject \");\nsubject = inputDevice.nextLine();\nSystem.out.println(\"Your subject is \" + subject + \" and you got \" + grade + \" grade.\");\n}"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 20,
+        "question": "_____ arithmetic might produce imprecise results.",
+        "options": [
+          "Integer",
+          "Character",
+          "Floating-point",
+          "Boolean"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 21,
+        "question": "The arithmetic operators are examples of _____, so named because they require two operands.",
+        "options": [
+          "remainder operators",
+          "modulus operators",
+          "unary operators",
+          "binary operators"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 22,
+        "question": "Which line of code correctly creates a Scanner object?",
+        "options": [
+          "Scanner inputDevice = new Scanner(in);",
+          "Scanner inputDevice = new Scanner(System.in)",
+          "Scanner inputDevice = new Scanner(System);",
+          "Scanner inputDevice = new Scanner(System.in);"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 23,
+        "question": "The term “_____” refers to the mathematical accuracy of a value.",
+        "options": [
+          "real integers",
+          "single-precision floating-point number",
+          "float data",
+          "significant digits"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 24,
+        "question": "_____ occurs when both of the operands are whole numbers.",
+        "options": [
+          "Data modeling",
+          "An unlike assignment",
+          "Integer division",
+          "A type cast"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 25,
+        "question": "A(n) _____ dialog box typically displays the options Yes, No, and Cancel.",
+        "options": [
+          "answer",
+          "input",
+          "confirm",
+          "message"
+        ],
+        "correctAnswer": 2
+      }
+    ]
+  },
+  {
+    "categoryId": "quiz-3-ch3",
+    "categoryName": "Quiz 3 (Chapter 3)",
+    "questions": [
+      {
+        "id": 1,
+        "question": "An inner block is _____ or contained within an outer block.",
+        "options": [
+          "shadowed",
+          "nested",
+          "overloaded",
+          "composed"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 2,
+        "question": "The interface is the part of a method that the method’s client does not see.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 3,
+        "question": "A _____ includes the class name, a dot, and the method name.",
+        "options": [
+          "fully qualified identifier",
+          "constant",
+          "method header",
+          "static method"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 4,
+        "question": "A(n) _____ block begins immediately after the method declaration and ends at the end of the method.",
+        "options": [
+          "outer",
+          "nested",
+          "inner",
+          "overlapped"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 5,
+        "question": "The arguments in a method call are often referred to as _____. The variables in the method declaration that accept the values from the actual parameters are _____.",
+        "options": [
+          "actual parameters, formal parameters",
+          "default parameters, formal parameters",
+          "formal parameters, actual parameters",
+          "call parameters, called parameters"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 6,
+        "question": "Any class can contain an unlimited number of methods.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 7,
+        "question": "A(n) _____ is a program module that contains a series of statements that carry out a task.",
+        "options": [
+          "method",
+          "application",
+          "declaration",
+          "argument"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 8,
+        "question": "Using _____, you can use one term to indicate diverse meanings.",
+        "options": [
+          "overloading",
+          "the scope level",
+          "the inner block",
+          "overriding"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 9,
+        "question": "You could name another method main() as long as you did not include _____ within the parentheses.",
+        "options": [
+          "String[]",
+          "main()",
+          "Execute[]",
+          "start()"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 10,
+        "question": "Within any class or method, the code between a pair of curly braces is called a(n) _____.",
+        "options": [
+          "argument",
+          "scope",
+          "overload",
+          "block"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 11,
+        "question": "How can you use a method without instantiating its object?",
+        "options": [
+          "By using a public modifier in the method’s header",
+          "By using a static modifier in the method’s header",
+          "By using a return type",
+          "By using a fully qualified identifier"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 12,
+        "question": "Which of the following causes a method to end and the program’s logic to go back to the calling method?",
+        "options": [
+          "An import statement",
+          "A return statement",
+          "An unreachable statement",
+          "A method statement"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 13,
+        "question": "Parentheses in a method declaration contain parameters that are “ dropped into” the method.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 14,
+        "question": "A block can exist entirely within another block or entirely outside and separate from another block, but blocks can never overlap.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 15,
+        "question": "To execute a method, you _____ it from another method.",
+        "options": [
+          "declare",
+          "invoke",
+          "define",
+          "initialize"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 16,
+        "question": "A method’s identifier must be more than one word, must have embedded spaces, and can be a Java keyword.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 17,
+        "question": "A return value must match the return type or be promotable to the return type.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 18,
+        "question": "Consider the following method declaration:\nvoid myMethod(int age, String name)\nWhich of the following methods would you choose for it to be not ambiguous?",
+        "options": [
+          "void myMethod(int x, String y)",
+          "void myMethod(String name, int age)",
+          "String myMethod(int zipCode, String address)",
+          "String myMethod(int Grade, String subject)"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 19,
+        "question": "Data items you use in a call to a method are called _____.",
+        "options": [
+          "instance variables",
+          "headers",
+          "arguments",
+          "method declarations"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 20,
+        "question": "_____ is a principle of object-oriented programming that describes the encapsulation of method details within a class.",
+        "options": [
+          "A calling method",
+          "Implementation hiding",
+          "An interface",
+          "Instantiation"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 21,
+        "question": "The combination of the method name and the number, types, and order of argument is a _____.",
+        "options": [
+          "data field",
+          "method’s signature",
+          "dead code",
+          "method’s header"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 22,
+        "question": "When you overload a Java method, you write multiple methods with a shared name.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 23,
+        "question": "The arguments in a method call are often referred to as _____.",
+        "options": [
+          "concept parameters",
+          "argument lists",
+          "actual parameters",
+          "constants"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 24,
+        "question": "_____ a method allows you to use one identifier to execute diverse tasks.",
+        "options": [
+          "Encapsulating",
+          "Calling",
+          "Interfacing",
+          "Overloading"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 25,
+        "question": "An application’s main() method must have a void return type.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": 0
+      }
+    ]
+  },
+  {
+    "categoryId": "homework-3-ch3",
+    "categoryName": "Homework 3 (Chapter 3)",
+    "questions": [
+      {
+        "id": 1,
+        "question": "If a method is written to receive a double parameter, and you pass an int to the method, then the method will _____________.",
+        "options": [
+          "work correctly; the int will be promoted to a double",
+          "work correctly; the parameter type will automatically become an int",
+          "execute but issue a warning",
+          "not work; an error message will be issued"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 2,
+        "question": "The code between a pair of curly braces in a method is a _____________.",
+        "options": [
+          "function",
+          "brick",
+          "block",
+          "sector"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 3,
+        "question": "Advantages to creating methods in addition to the main() method include all of the following except _____.",
+        "options": [
+          "the main() method is easier to follow",
+          "all methods are prewritten, saving the programmer work",
+          "it is easier to determine the overall intent of statements encapsulated in the methods",
+          "methods are reusable"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 4,
+        "question": "All method declarations contain _____________.",
+        "options": [
+          "arguments",
+          "one or more explicitly named access specifiers",
+          "parentheses",
+          "the keyword static"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 5,
+        "question": "The method with the declaration public static char procedure(double d) has a method type of _____________.",
+        "options": [
+          "public",
+          "static",
+          "char",
+          "double"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 6,
+        "question": "A method is declared as public static void showResults(double d, int i). Which of the following is a correct method call?",
+        "options": [
+          "showResults(double d, int i);",
+          "showResults(12.2, 67);",
+          "showResults(4, 99.7);",
+          "Two of these are correct."
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 7,
+        "question": "In Java, methods must include all of the following except _____________.",
+        "options": [
+          "a call to another method",
+          "a declaration",
+          "curly braces",
+          "a body"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 8,
+        "question": "Nonambiguous, overloaded methods must have the same _____________.",
+        "options": [
+          "types of parameters",
+          "number of parameters",
+          "parameter names",
+          "name"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 9,
+        "question": "The method public static boolean testValue(int response) returns _____________.",
+        "options": [
+          "no value",
+          "an int value",
+          "a boolean value",
+          "You cannot determine what is returned."
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 10,
+        "question": "When a block exists within another block, the blocks are _____________.",
+        "options": [
+          "structured",
+          "illegal",
+          "sheltered",
+          "nested"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 11,
+        "question": "Which of the following method declarations is correct for a static method named displayFacts() if the method receives an int argument?",
+        "options": [
+          "public static int displayFacts()",
+          "public void displayFacts(int data)",
+          "public static void displayFacts(int data)",
+          "public void displayFacts(static int)"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 12,
+        "question": "If a method is written to receive an int parameter, and you pass a double to the method, then the method will _____________.",
+        "options": [
+          "work correctly; the double will be promoted to an int",
+          "work correctly, but the double might lose some data",
+          "execute but issue a warning",
+          "not work; an error message will be issued"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 13,
+        "question": "You can declare variables with the same name multiple times _____________.",
+        "options": [
+          "within a statement",
+          "within a block",
+          "within a method",
+          "You never can declare multiple variables with the same name."
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 14,
+        "question": "Which of the following method declarations is correct for a static method named computeSum() if the method receives two double arguments?",
+        "options": [
+          "public static double, double computeSum()",
+          "public static void computeSum(double a, double b)",
+          "public int computeSum(double a, double b)",
+          "public static int computeSum(double a, b)"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 15,
+        "question": "A public static method named computeSum() is located in ClassA. To call the method from within ClassB, use the statement _____________.",
+        "options": [
+          "ClassA.computeSum();",
+          "ClassB(computeSum());",
+          "ComputeSum(ClassA);",
+          "You cannot call computeSum() from within ClassB."
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 16,
+        "question": "The portion of a program within which you can reference a variable is the variable’s _____________.",
+        "options": [
+          "scope",
+          "space",
+          "domain",
+          "range"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 17,
+        "question": "Which of the following could be the last legally coded line of a method declared as public static int getVal(double sum)?",
+        "options": [
+          "return;",
+          "return 77;",
+          "return 2.3;",
+          "Any of these could be the last coded line of the method."
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 18,
+        "question": "In the method header public static boolean(int age), age is a(n) _____.",
+        "options": [
+          "argument",
+          "parameter",
+          "return value",
+          "final value"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 19,
+        "question": "The method with the declaration public static int aMethod(double d) is a method type of _____________.",
+        "options": [
+          "static",
+          "int",
+          "double",
+          "You cannot determine the method type."
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 20,
+        "question": "Which of the following is a correct call to a method declared as public static void aMethod(char code)?",
+        "options": [
+          "void aMethod();",
+          "void aMethod('V');",
+          "aMethod(char 'M');",
+          "aMethod('Q');"
+        ],
+        "correctAnswer": 3
+      }
+    ]
+  },
+  {
+    "categoryId": "quiz-4-ch4",
+    "categoryName": "Quiz 4 (Chapter 4)",
+    "questions": [
+      {
+        "id": 1,
+        "question": "The _____ package is implicitly imported into Java programs and is the only automatically imported, named package.",
+        "options": [
+          "System",
+          "JOptionPane",
+          "javax.swing",
+          "java.lang"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 4,
+        "question": "It is not necessary to create an instance of the Math class because the constants and methods of the class are _____.",
+        "options": [
+          "final",
+          "public",
+          "static",
+          "void"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 5,
+        "question": "When you write default constructors, you cannot write versions that receive parameters.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 6,
+        "question": "Assigning _____ to a field means that no other classes can access the field’s values.",
+        "options": [
+          "private access",
+          "protected access",
+          "key access",
+          "public access"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 7,
+        "question": "The _____ statement notifies the program that you will be using the data and method names that are part of the imported class or package.",
+        "options": [
+          "package",
+          "use",
+          "import",
+          "class"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 8,
+        "question": "If you want all objects to share a single nonchanging value, then the field is static and _____.",
+        "options": [
+          "final",
+          "end",
+          "permanent",
+          "class"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 9,
+        "question": "You can use _____ arguments to initialize field values, but you can also use arguments for any other purpose.",
+        "options": [
+          "object",
+          "data",
+          "field",
+          "constructor"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 10,
+        "question": "A(n) _____ is a type whose implementation is hidden and accessed through its public methods.",
+        "options": [
+          "constructor",
+          "abstract data type",
+          "method body",
+          "reserved type"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 11,
+        "question": "A(n) _____ method is a method that creates and initializes class objects.",
+        "options": [
+          "instance",
+          "accessor",
+          "constructor",
+          "nonstatic"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 12,
+        "question": "Because the square root of a negative number is not defined, what is the result of this statement:\nSystem.out.println (Math.sqrt(-16));?",
+        "options": [
+          "NaN",
+          "Syntax error",
+          "Runtime error message",
+          "–4"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 13,
+        "question": "Normally, you declare constructors to be _____ so that other classes can instantiate objects that belong to the class.",
+        "options": [
+          "reserved",
+          "private",
+          "default",
+          "public"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 14,
+        "question": "The java.lang package is implicitly imported into every program you write. The classes it contains are _____ that provide the basis of the Java programming language.",
+        "options": [
+          "static classes",
+          "fundamental classes",
+          "anonymous classes",
+          "optional classes"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 15,
+        "question": "When you instantiate an object from a class, _____ is reserved for each instance field in the class.",
+        "options": [
+          "a constructor",
+          "a field name",
+          "memory",
+          "a signature"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 16,
+        "question": "A(n) _____ constructor is one that requires no arguments.",
+        "options": [
+          "explicit",
+          "write",
+          "default",
+          "class"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 17,
+        "question": "A unique identifier used in a database is a _____ key.",
+        "options": [
+          "public",
+          "primary",
+          "static",
+          "special"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 18,
+        "question": "An application or a class that instantiates objects of another prewritten class is a _____.",
+        "options": [
+          "class user",
+          "static method",
+          "header",
+          "mutator method"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 19,
+        "question": "After an object has been instantiated, its methods can be accessed using the object’s _____, a dot, and a method call.",
+        "options": [
+          "operator",
+          "output",
+          "class",
+          "identifier"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 20,
+        "question": "Which of the following is NOT an initial value assigned to an object’s data field by a default constructor?",
+        "options": [
+          "Character fields set to Unicode '\\u0000'",
+          "A field of object references set to null",
+          "Boolean fields set to true",
+          "Numeric fields set to 0"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 21,
+        "question": "_____ are the data components of a class.",
+        "options": [
+          "Data fields",
+          "Instance variables",
+          "Class users",
+          "Parameter types"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 22,
+        "question": "Another name for a nonstatic member class is a(n) _____.",
+        "options": [
+          "static member class",
+          "local class",
+          "inner class",
+          "anonymous class"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 24,
+        "question": "In order to allocate the needed memory for an object, you must use the _____ operator.",
+        "options": [
+          "type",
+          "main",
+          "return",
+          "new"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 25,
+        "question": "Every object is a _____ of a more general class.",
+        "options": [
+          "member",
+          "method",
+          "field",
+          "constant"
+        ],
+        "correctAnswer": 0
+      }
+    ]
+  },
+  {
+    "categoryId": "homework-4-ch4",
+    "categoryName": "Homework 4 (Chapter 4)",
+    "questions": [
+      {
+        "id": 1,
+        "question": "An object’s data items are also known as _____________.",
+        "options": [
+          "fields",
+          "functions",
+          "themes",
+          "instances"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 2,
+        "question": "Most class data fields are _____________.",
+        "options": [
+          "private",
+          "public",
+          "static",
+          "final"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 3,
+        "question": "If you use the automatically supplied default constructor when you create an object, _____________.",
+        "options": [
+          "int fields are set to 0 (zero)",
+          "char fields are set to blank",
+          "boolean fields are set to true",
+          "String fields are set to blanks"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 4,
+        "question": "The body of a class is always written _____________.",
+        "options": [
+          "in a single line, as the first statement in a class",
+          "within parentheses",
+          "between curly braces",
+          "as a method call"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 5,
+        "question": "Which of the following statements determines the square root of a number and assigns it to the variable s?",
+        "options": [
+          "s = sqrt(number);",
+          "s = Math.sqrt(number);",
+          "number = sqrt(s);",
+          "number = Math.sqrt(s);"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 6,
+        "question": "Which of the following expressions correctly returns an integer that represents the month of a LocalDate object named hireDate?",
+        "options": [
+          "getMonth(hireDate)",
+          "getMonthValue(hireDate)",
+          "hireDate.getMonthValue()",
+          "hireDate.setMonthValue()"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 7,
+        "question": "Methods that you reference with individual objects are _____________.",
+        "options": [
+          "private",
+          "public",
+          "static",
+          "nonstatic"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 8,
+        "question": "A constructor _____________ parameters.",
+        "options": [
+          "can receive",
+          "cannot receive",
+          "must receive",
+          "can receive a maximum of 10"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 9,
+        "question": "You send messages or information to an object through its _____________.",
+        "options": [
+          "fields",
+          "methods",
+          "classes",
+          "type"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 10,
+        "question": "The concept of allowing a class’s private data to be changed only by a class’s own methods is known as _____________.",
+        "options": [
+          "structured logic",
+          "object orientation",
+          "information hiding",
+          "data masking"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 11,
+        "question": "Suppose you declare an object as Book myJournal;. Before you store data in myJournal, you _____________.",
+        "options": [
+          "also must explicitly allocate memory for it",
+          "need not explicitly allocate memory for it",
+          "must explicitly allocate memory for it only if it has a constructor",
+          "cannot explicitly declare memory for it"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 12,
+        "question": "Variables that are shared by every instantiation of a class are _____________.",
+        "options": [
+          "class variables",
+          "private variables",
+          "public variables",
+          "illegal"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 13,
+        "question": "Usually, you want each instantiation of a class to have its own copy of _____________.",
+        "options": [
+          "the data fields but not the methods",
+          "the methods but not the data fields",
+          "both the data fields and the methods",
+          "neither the data fields nor the methods"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 14,
+        "question": "The keyword final used with a variable declaration indicates _____________.",
+        "options": [
+          "the end of the program",
+          "it is in a static method",
+          "a symbolic constant",
+          "that no more variables will be declared in the program"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 15,
+        "question": "A constructor _____________ overloaded.",
+        "options": [
+          "must be",
+          "cannot be",
+          "can be",
+          "is always automatically"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 16,
+        "question": "If you declare a variable as an instance variable within a class, and you declare and use the same variable name within a method of the class, then within the method, _____________.",
+        "options": [
+          "the variable used inside the method takes precedence",
+          "the class instance variable takes precedence",
+          "the two variables refer to a single memory address",
+          "an error will occur"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 17,
+        "question": "If a class is named Student, the class constructor name is _____________.",
+        "options": [
+          "any legal Java identifier",
+          "any legal Java identifier that begins with S",
+          "StudentConstructor()",
+          "Student()"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 18,
+        "question": "The this reference _____________.",
+        "options": [
+          "can be used implicitly",
+          "must be used implicitly",
+          "must not be used implicitly",
+          "must not be used"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 19,
+        "question": "A program or class that instantiates objects of another prewritten class is a(n) _____________.",
+        "options": [
+          "class client",
+          "superclass",
+          "object",
+          "patron"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 20,
+        "question": "If you create a class that contains one method, and you instantiate two objects, you usually store _____________ for use with the objects.",
+        "options": [
+          "one copy of the method",
+          "two copies of the method",
+          "two different methods containing two different this references",
+          "data only (the methods are not stored)"
+        ],
+        "correctAnswer": 3
+      }
+    ]
+  },
+  {
+    "categoryId": "quiz-5-ch5",
+    "categoryName": "Quiz 5 (Chapter 5)",
+    "questions": [
+      {
+        "id": 1,
+        "question": "A(n) _____ is a series of if statements that determine whether a value falls within a specified range.",
+        "options": [
+          "if check",
+          "range test",
+          "range check",
+          "scope check"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 2,
+        "question": "The expressions on each side of the && and || operators are evaluated only as far as necessary to determine whether the entire expression is true or false . This feature is called a _____.",
+        "options": [
+          "dual-alternative selection",
+          "sequence structure",
+          "switch expression",
+          "short-circuit evaluation"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 3,
+        "question": "You are never required to use a switch structure; you can always achieve the same results with _____ statements.",
+        "options": [
+          "looping",
+          "nested if",
+          "boolean",
+          "sequence-structure"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 4,
+        "question": "You write pseudocode in everyday language, not the syntax used in a programming language.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 5,
+        "question": "The compiler does not take indentation into account when compiling code, but consistent indentation can help readers understand a program’s _____.",
+        "options": [
+          "decision",
+          "class",
+          "logic",
+          "machine language"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 6,
+        "question": "Both & and | are valid Java operators, but a single & or | with integer operands operates on individual _____ rather than making comparisons in logical conditions as && and || do.",
+        "options": [
+          "characters",
+          "constants",
+          "bits",
+          "variables"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 9,
+        "question": "When you block statements, you must remember that any _____ you declare within a block is local to that block.",
+        "options": [
+          "decision",
+          "variable",
+          "expression",
+          "method"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 10,
+        "question": "In the switch structure, break is followed by one of the possible values for the test expression and a colon.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 11,
+        "question": "_____ is a tool that helps programmers plan a program’s logic by writing plain English statements.",
+        "options": [
+          "A flowchart",
+          "Pseudocode",
+          "A sequence structure",
+          "A decision structure"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 12,
+        "question": "When using equals and not equals for comparisons with objects, you compare the objects’ _____ instead of actual values.",
+        "options": [
+          "memory addresses",
+          "Boolean values",
+          "primitive data types",
+          "reference fields"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 13,
+        "question": "When writing an if statement with the two-line format, you must be sure to type a semicolon at the end of the first line in order to ensure accurate results.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 14,
+        "question": "When you use the && operator, you must include a complete _____ on each side.",
+        "options": [
+          "mathematical expression",
+          "variable",
+          "operator",
+          "Boolean expression"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 15,
+        "question": "_____ requires three expressions separated with a question mark and a colon.",
+        "options": [
+          "The conditional operator",
+          "The conditional statement",
+          "A sequence structure",
+          "A flowchart"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 16,
+        "question": "The AND operator is written as two _____.",
+        "options": [
+          "ampersands ( && )",
+          "equals signs ( = )",
+          "asterisks ( * )",
+          "plus signs ( + )"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 17,
+        "question": "Statements in which an if structure is contained inside another if structure are commonly called _____ if statements.",
+        "options": [
+          "inside",
+          "logical",
+          "nested",
+          "blocked"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 18,
+        "question": "The _____ operator is written as the exclamation point (!).",
+        "options": [
+          "NOT",
+          "AND",
+          "assignment",
+          "equality"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 19,
+        "question": "When working with logical operators, you can always use _____ to change precedence.",
+        "options": [
+          "semicolons",
+          "break statements",
+          "parentheses",
+          "conditional operators"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 21,
+        "question": "Computers contain switches that are set to on or off .",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 22,
+        "question": "A _____ chooses among alternative courses of action based on some value within a program.",
+        "options": [
+          "decision structure",
+          "sequence structure",
+          "short-circuit structure",
+          "block structure"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 23,
+        "question": "You use the NOT operator, which is written as the exclamation point ( ! ), to negate the result of any Boolean expression.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 24,
+        "question": "An alternative to using a Boolean expression, such as someVariable == 10, is to store the Boolean expression’s value in a boolean type variable.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 25,
+        "question": "A(n) _____ is particularly useful when two conditions must be met before some action is taken.",
+        "options": [
+          "nested if statement",
+          "equivalency operator ( == )",
+          "logical NOT operator ( ! )",
+          "sequence structure"
+        ],
+        "correctAnswer": 0
+      }
+    ]
+  },
+  {
+    "categoryId": "homework-5-ch5",
+    "categoryName": "Homework 5 (Chapter 5)",
+    "questions": [
+      {
+        "id": 1,
+        "question": "You can use the ____________ statement to terminate a switch statement.",
+        "options": [
+          "switch",
+          "break",
+          "case",
+          "end"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 2,
+        "question": "What is the output of the following code segment?\nt = 10;\nif(t > 7)\n{\n   System.out.print(\"AAA\");\n   System.out.print(\"BBB\");\n}",
+        "options": [
+          "AAA",
+          "BBB",
+          "AAABBB",
+          "nothing"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 3,
+        "question": "Assuming a variable y has been assigned the value 6, the value of !(y < 7) is ____________.",
+        "options": [
+          "6",
+          "7",
+          "true",
+          "false"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 4,
+        "question": "The logical structure in which one instruction occurs after another with no branching is a ____________.",
+        "options": [
+          "sequence",
+          "selection",
+          "loop",
+          "case"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 5,
+        "question": "What is the output of the following code segment?\nt = 7;\nif(t > 7)\n{\n   System.out.print(\"AAA\");\n   System.out.print(\"BBB\");\n}",
+        "options": [
+          "AAA",
+          "BBB",
+          "AAABBB",
+          "nothing"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 6,
+        "question": "A decision is based on a(n) ____________ value.",
+        "options": [
+          "Boolean",
+          "absolute",
+          "definitive",
+          "convoluted"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 7,
+        "question": "Which of the following is not a type of if statement?",
+        "options": [
+          "single-alternative",
+          "dual-alternative",
+          "reverse",
+          "nested"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 8,
+        "question": "Assuming a variable w has been assigned the value 15, what does the following statement do?\nw == 15 ? x = 2 : x = 0;",
+        "options": [
+          "assigns 15 to w",
+          "assigns 2 to x",
+          "assigns 0 to x",
+          "nothing"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 9,
+        "question": "The operator that combines two conditions into a single Boolean value that is true when at least one of the conditions is true is ____________.",
+        "options": [
+          "||",
+          "!!",
+          "$$",
+          "&&"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 10,
+        "question": "Which of the following has the lowest precedence?",
+        "options": [
+          "<",
+          "==",
+          "&&",
+          "||"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 11,
+        "question": "Which of the following cannot be the argument tested in a switch statement?",
+        "options": [
+          "int",
+          "char",
+          "double",
+          "String"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 12,
+        "question": "Assuming a variable f has been initialized to 5, which of the following statements sets g to 0?",
+        "options": [
+          "if(f > 6 || f != 5) g = 0;",
+          "if(f < 3 || f > 9) g = 0;",
+          "if(f >= 0 || f < 2) g = 0;",
+          "if(f == 0 || f == 2) g = 0;"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 13,
+        "question": "What is the output of the following code segment?\nt = 0;\nif(t > 7)\n   System.out.print(\"AAA\");\n   System.out.print(\"BBB\");",
+        "options": [
+          "AAA",
+          "BBB",
+          "AAABBB",
+          "nothing"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 14,
+        "question": "The operator that combines two conditions into a single Boolean value that is true only when both of the conditions are true is ____________.",
+        "options": [
+          "$$",
+          "&&",
+          "||",
+          "!!"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 15,
+        "question": "Which of the following displays Error when a student ID is less than 1,000 or more than 9999?",
+        "options": [
+          "if(stuId < 1000) if(stuId > 9999)\nSystem.out.println(\"Error\");",
+          "if(stuId < 1000 && stuId > 9999)\nSystem.out.println(\"Error\");",
+          "if(stuId < 1000)\n   System.out.println(\"Error\");\nelse\n   if(stuId > 9999)\n      System.out.println(\"Error\");",
+          "if(stuId < 1000 || > 9999)\nSystem.out.println(\"Error\");"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 16,
+        "question": "Assuming the variable score has been assigned the value 9, which of the following does not display XXX?",
+        "options": [
+          "if(score <= 9) System.out.println(\"XXX\");",
+          "if(score > 9); System.out.println(\"XXX\");",
+          "if(score > 0); System.out.println(\"XXX\");",
+          "if(score == 5) System.out.println(\"XXX\");"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 17,
+        "question": "Which of the following is typically used in a flowchart to indicate a decision?",
+        "options": [
+          "square",
+          "rectangle",
+          "oval",
+          "diamond"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 18,
+        "question": "Which of the following statements correctly outputs the names of voters who live in district 6 and voters who live in district 7?",
+        "options": [
+          "if(district == 6 || 7)\nSystem.out.println(\"Name is \" + name);",
+          "if(district == 6 || district == 7)\nSystem.out.println(\"Name is \" + name);",
+          "if(district = 6 && district == 7)\nSystem.out.println(\"Name is \" + name);",
+          "if(district != 6 && district != 7)\nSystem.out.println(\"Name is \" + name);"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 19,
+        "question": "In Java, the value of (14 > 7) is ____________.",
+        "options": [
+          "true",
+          "false",
+          "14",
+          "7"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 20,
+        "question": "When you code an if statement within another if statement, the statements are ____________.",
+        "options": [
+          "notched",
+          "nested",
+          "nestled",
+          "sheltered"
+        ],
+        "correctAnswer": 1
+      }
+    ]
+  },
+  {
+    "categoryId": "quiz-6-ch6",
+    "categoryName": "Quiz 6 (Chapter 6)",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Many seasoned programmers start counter values at 1 because they are used to doing so when working with arrays",
+        "options": [
+          "False",
+          "True"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 2,
+        "question": "You can initialize more than one variable in a for loop by placing a(n) _____ between the separate statements.",
+        "options": [
+          "semicolon",
+          "period",
+          "comma",
+          "equal sign"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 3,
+        "question": "What is the output of the following code?\nint loopCount = 1;\nwhile(loopCount < 3)\n{\n   System.out.println(\"Hello\");\n   loopCount = loopCount + 1;\n}",
+        "options": [
+          "Hello",
+          "HelloHello",
+          "Hello\nHello\nHello",
+          "Hello\nHello"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 4,
+        "question": "A loop that never ends is called a(n) _____.",
+        "options": [
+          "loop fusion",
+          "block",
+          "definite loop",
+          "infinite loop"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 5,
+        "question": "What kind of loop is the following code?\nint response = keyboard.nextInt();\nwhile (response == 1)\n{\n    System.out.print (\"Enter 1 to continue; 0 to stop\");\n    response = keyboard.nextInt();\n}",
+        "options": [
+          "Event-driven",
+          "Posttest",
+          "Counted",
+          "Definite"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 6,
+        "question": "_____ is a technique that can improve loop performance by combining two loops into one.",
+        "options": [
+          "Short-circuit evaluation",
+          "Prefix incrementing",
+          "Do-nothing looping",
+          "Loop fusion"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 7,
+        "question": "Use a(n) ____ loop to execute a body of statements continually as long as the Boolean expression that controls entry into the loop continues to be true.",
+        "options": [
+          "control",
+          "definite",
+          "while",
+          "empty"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 8,
+        "question": "You can initialize one or more variables in the first section of a  for  statement.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 9,
+        "question": "In a do…while loop, the loop will continue to execute until ____.",
+        "options": [
+          "the loop control variable is true",
+          "the user types EXIT",
+          "the program terminates",
+          "the loop control variable is false"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 10,
+        "question": "It is important that the loop control ____ be altered within the body of the loop.",
+        "options": [
+          "value",
+          "argument",
+          "constant",
+          "variable"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 11,
+        "question": "What is the output of the following code?\nint loopCount = 3;\nwhile(loopCount > 1)\n{\n   System.out.println(\"Hello\");\n   loopCount = loopCount - 1;\n}",
+        "options": [
+          "HelloHello",
+          "Hello\nHello",
+          "Hello",
+          "Hello\nHello\nHello"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 12,
+        "question": "What is the output of the following code?\nfor (int loop = 1; loop <3; ++loop){\n   System.out.print(1);\n   for (int loop2 = 1; loop2<3; ++loop2)\n{\n      System.out.print(2);\n}\n}",
+        "options": [
+          "122122",
+          "112222",
+          "1232212322",
+          "122212221222"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 13,
+        "question": "What is wrong with the following code?\nx=1;\n   while (x<5);\n   { System.out.println (x);\n           x++;\n   }",
+        "options": [
+          "A semicolon at the end of the while expression",
+          "Incorrect initialization",
+          "Incorrect use of the prefix increment operator",
+          "A syntax error in the println method"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 14,
+        "question": "Assume  d and x are integers:\nd = 5;\nx = 2 * ++d;\nWhat is the value of x ?",
+        "options": [
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 15,
+        "question": "The process of repeatedly increasing a value by some amount is known as _____.",
+        "options": [
+          "checking",
+          "adding",
+          "accumulating",
+          "containing"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 16,
+        "question": "Which of the following is an infinite loop?",
+        "options": [
+          "loopCount = 1;\n  while(loopCount < 3);\n  {\n     System.out.println(\"Hello\");\n  }",
+          "loopCount = 1;\n  while(loopCount < 3);\n  {\n     System.out.println(\"Hello\");\n     loopCount = loopCount + 1;\n  }",
+          "loopCount = 5;\n  while(loopCount > 3);\n  {\n     System.out.println(\"Hello\");\n     loopCount = loopCount - 1;\n  }",
+          "loopCount = 4;\n  while(loopCount < 3);\n  {\n     System.out.println(\"Hello\");\n     loopCount = loopCount + 1;\n  }"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 17,
+        "question": "A(n) _____ loop is a special loop that is used when a definite number of loop iterations is required",
+        "options": [
+          "for",
+          "while",
+          "else",
+          "do…while"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 18,
+        "question": "Shortcut operators are a programmer’s only choice when incrementing or accumulating a variable’s value.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 19,
+        "question": "Consider int value=24 .\nWhich of the following prefix increment operators adds 1 to a value ?",
+        "options": [
+          "value++",
+          "value+=",
+          "+=value",
+          "++value"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 20,
+        "question": "The statements that make up a loop body will continue to execute as long as the expression value remains false.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 21,
+        "question": "One execution of any loop is called a(n) _____.",
+        "options": [
+          "prime",
+          "iteration",
+          "loop",
+          "run"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 22,
+        "question": "A loop that never ends is called a(n) ____ loop.",
+        "options": [
+          "infinite",
+          "for",
+          "definite",
+          "while"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 23,
+        "question": "You can use virtually any number of nested loops; however, at some point, your machine will no longer be able to store all the necessary looping information.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 24,
+        "question": "Programmers rarely use indefinite loops when validating input data.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 25,
+        "question": "With _____ loops, the order of the conditional expressions can be important.",
+        "options": [
+          "pretest",
+          "nested",
+          "posttest",
+          "indefinite"
+        ],
+        "correctAnswer": 1
+      }
+    ]
+  },
+  {
+    "categoryId": "homework-6-ch6",
+    "categoryName": "Homework 6 (Chapter 6)",
+    "questions": [
+      {
+        "id": 1,
+        "question": "A loop that never ends is a(n) ____________ loop.",
+        "options": [
+          "infinite",
+          "iterative",
+          "structured",
+          "illegal"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 2,
+        "question": "What does the following statement output?\n   for(a = 0; a < 5; ++a)\n      System.out.print(a + \" \");",
+        "options": [
+          "0 0 0 0 0",
+          "0 1 2 3 4",
+          "0 1 2 3 4 5",
+          "nothing"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 3,
+        "question": "What is the output of the following code?\ne = 1;\nwhile(e < 4);\n   System.out.print(e + \" \");",
+        "options": [
+          "nothing",
+          "1",
+          "1 1 1 1 1 ...",
+          "4 4 4 4 4 ..."
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 4,
+        "question": "What is the output of the following code?\nb = 3;\nwhile(b < 6)\n   System.out.print(b + \" \");",
+        "options": [
+          "3",
+          "3 4 5",
+          "3 4 5 6",
+          "3 3 3 3 3 3 ..."
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 5,
+        "question": "What does the following program segment output?\nd = 0;\ndo\n{\n   System.out.print(d + \" \");\n   d++;\n} while (d < 2);",
+        "options": [
+          "0",
+          "0 1",
+          "0 1 2",
+          "nothing"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 6,
+        "question": "What does the following program segment output?\nfor(m = 0; m < 4; ++m);\n   for(n = 0; n < 2; ++n);\n      System.out.print(m + \" \" + n + \" \");",
+        "options": [
+          "0 0 0 1 1 0 1 1 2 0 2 1 3 0 3 1",
+          "0 1 0 2 1 1 1 2 2 1 2 2",
+          "4 2",
+          "3 1"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 7,
+        "question": "The prefix ++ is a ____________ operator.",
+        "options": [
+          "unary",
+          "binary",
+          "tertiary",
+          "postfix"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 8,
+        "question": "What does the following program segment output?\nfor(f = 0; f < 3; ++f)\n   for(g = 0; g < 2; ++g)\n      System.out.print(f + \" \" + g + \" \");",
+        "options": [
+          "0 0 0 1 1 0 1 1 2 0 2 1",
+          "0 1 0 2 0 3 1 1 1 2 1 3",
+          "0 1 0 2 1 1 1 2",
+          "0 0 0 1 0 2 1 0 1 1 1 2 2 0 2 1 2 2"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 9,
+        "question": "What does the following statement output?\nfor(f = 1, g = 4; f < g; ++f, ––g)\n   System.out.print(f + \" \" + g + \" \");",
+        "options": [
+          "1 4 2 5 3 6 4 7 ...",
+          "1 4 2 3 3 2",
+          "1 4 2 3",
+          "nothing"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 10,
+        "question": "What is the output of the following code?\nb = 3;\nwhile(b < 6)\n{\n   System.out.print(b + \" \");\n   b = b + 1;\n}",
+        "options": [
+          "3",
+          "3 4 5",
+          "3 4 5 6",
+          "3 3 3 3 3 3 3 ..."
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 11,
+        "question": "The loop that performs its conditional check at the bottom of the loop is a ____________ loop.",
+        "options": [
+          "while",
+          "do ... while",
+          "for",
+          "for ... while"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 12,
+        "question": "If total = 100 and amt = 200, then after the statement total += amt, ____________.",
+        "options": [
+          "total is equal to 200",
+          "total is equal to 300",
+          "amt is equal to 100",
+          "amt is equal to 300"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 13,
+        "question": "You must always include ____________ in a for loop’s parentheses.",
+        "options": [
+          "two semicolons",
+          "three semicolons",
+          "two commas",
+          "three commas"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 14,
+        "question": "If m = 9, then after n = m++, the value of n is ____________.",
+        "options": [
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 15,
+        "question": "If m = 9, then after n = m++, the value of m is ____________.",
+        "options": [
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 16,
+        "question": "If g = 5, then after h = ++g, the value of h is ____________.",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 17,
+        "question": "A structure that allows repeated execution of a block of statements is a ____________.",
+        "options": [
+          "cycle",
+          "ring",
+          "loop",
+          "band"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 18,
+        "question": "To construct a loop that works correctly, you should initialize a loop control ____________.",
+        "options": [
+          "condition",
+          "constant",
+          "structure",
+          "variable"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 19,
+        "question": "What does the following statement output?\nfor(b = 1; b > 3; ++b)\n   System.out.print(b + \" \");",
+        "options": [
+          "1 1 1",
+          "1 2 3",
+          "1 2 3 4",
+          "nothing"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 20,
+        "question": "If j = 5 and k = 6, then the value of j++ == k is ____________.",
+        "options": [
+          "5",
+          "6",
+          "true",
+          "false"
+        ],
+        "correctAnswer": 3
+      }
+    ]
+  },
+  {
+    "categoryId": "quiz-7-ch7",
+    "categoryName": "Quiz 7 (Chapter 7)",
+    "questions": [
+      {
+        "id": 1,
+        "question": "To alter just one character in a StringBuilder , you can use the _____ method, which allows you to change a character at a specified position within a StringBuilder object.",
+        "options": [
+          "charAt()",
+          "insert()",
+          "append()",
+          "setCharAt()"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 2,
+        "question": "When the String class _____ method is used to compare two String s , it provides additional information to the user in the form of an integer value.",
+        "options": [
+          "equals()",
+          "toString()",
+          "equalsIgnoreCase()",
+          "compareTo()"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 3,
+        "question": "The _____ method allows you to replace all occurrences of some character within a String .",
+        "options": [
+          "replaceCharacter()",
+          "substring()",
+          "replace()",
+          "toString()"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 5,
+        "question": "_____ takes two integer arguments: a start position and an end position.",
+        "options": [
+          "substring()",
+          "indexOf()",
+          "parseDouble()",
+          "setLength()"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 6,
+        "question": "The _____ method and the  startsWith() method each take a  String argument and return  true or  false if a  String  object does or does not end or start with the specified argument, respectively.",
+        "options": [
+          "endsWith()",
+          "beginsWith()",
+          "strEnd()",
+          "length()"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 7,
+        "question": "_____ determines whether a specific character occurs within a String .",
+        "options": [
+          "substring()",
+          "indexOf()",
+          "Concatenation",
+          "A String variable"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 8,
+        "question": "When you declare a variable of a basic, primitive type, such as int x = 10; , the memory address where x is located holds the _____.",
+        "options": [
+          "reference to 10",
+          "value of 10",
+          "location in memory of 10",
+          "memory address of 10"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 9,
+        "question": "A StringBuilder object contains a memory block called _____.",
+        "options": [
+          "a wrapper",
+          "capacity",
+          "reference",
+          "a buffer"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 10,
+        "question": "The _____ method converts any object to a String .",
+        "options": [
+          "replace()",
+          "substring()",
+          "toString()",
+          "convertString()"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 12,
+        "question": "If you try to use an index that is greater than 0 or less than the index of the last position in the StringBuilder object, you cause an error known as an exception and your program terminates.\nStringBuilder text = new StringBuilder(\"Java Programming\");\nchar letter = text.charAt(5);",
+        "options": [
+          "False",
+          "True"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 14,
+        "question": "Consider the following statement:\nint anInt = Integer.parseInt(\"649\");\nYou can tell that parseInt()  is a(n) _____ method because you use it with the class name and not with an object.",
+        "options": [
+          "immutable",
+          "static",
+          "instance",
+          "programmer-defined"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 15,
+        "question": "The _____ method lets you add characters at a specific location within a StringBuilder object.",
+        "options": [
+          "append()",
+          "charAt()",
+          "insert()",
+          "setCharAt()"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 16,
+        "question": "A(n) _____ is a variable that holds a memory address.",
+        "options": [
+          "buffer",
+          "Character",
+          "immutable",
+          "reference"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 17,
+        "question": "The creators of Java chose _____ characters as the “extra” length for a StringBuilder object.",
+        "options": [
+          "48",
+          "36",
+          "12",
+          "16"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 18,
+        "question": "The _____ method returns the length of a String .",
+        "options": [
+          "length()",
+          "getLength()",
+          "getSize()",
+          "size()"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 19,
+        "question": "When working with String s , it is necessary to explicitly set a String to null .",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 20,
+        "question": "Which of the following correctly declares and initializes a String object?",
+        "options": [
+          "String greeting = \"Hello\";",
+          "String greeting == \"Hello\";",
+          "new String = Hello",
+          "String new = \"Hello\""
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 21,
+        "question": "The StringBuffer class is more efficient than the StringBuilder class because it can execute multiple threads during program execution.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 23,
+        "question": "As an object, a String variable name is not a simple data type—it is a reference; that is, it is a variable that holds a memory address.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 24,
+        "question": "Any string value that is input into a program can be used in arithmetic operations.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 25,
+        "question": "The _____ class contains standard methods for testing the values of characters.",
+        "options": [
+          "character",
+          "char",
+          "Character",
+          "StringChar"
+        ],
+        "correctAnswer": 2
+      }
+    ]
+  },
+  {
+    "categoryId": "homework-7-ch7",
+    "categoryName": "Homework 7 (Chapter 7)",
+    "questions": [
+      {
+        "id": 1,
+        "question": "The method that extracts a String from another String is ____________.",
+        "options": [
+          "extract()",
+          "parseString()",
+          "substring()",
+          "append()"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 2,
+        "question": "For an alternative to the String class, and so that you can change a String’s contents, you can use ____________.",
+        "options": [
+          "char",
+          "StringHolder",
+          "StringBuilder",
+          "StringMerger"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 3,
+        "question": "Suppose that a String is declared as:\nString aStr = new String(\"lima bean\");\nThe value of aStr.equals(\"Lima Bean\") is ____________.",
+        "options": [
+          "true",
+          "false",
+          "illegal",
+          "unknown"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 4,
+        "question": "If String movie = new String(\"Finding Dory\");, the value of movie.indexOf('i') is ____________.",
+        "options": [
+          "true",
+          "false",
+          "1",
+          "2"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 5,
+        "question": "The method that determines whether two String objects are equivalent, regardless of case, is ____________.",
+        "options": [
+          "equalsIgnoreCase()",
+          "toUpperCase()",
+          "equalsNoCase()",
+          "equals()"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 6,
+        "question": "A sequence of characters enclosed within double quotation marks is a ____________.",
+        "options": [
+          "literal string",
+          "symbolic string",
+          "prompt",
+          "command"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 7,
+        "question": "Unlike when you create a String, when you create a StringBuilder, you must use the keyword ____________.",
+        "options": [
+          "buffer",
+          "new",
+          "null",
+          "class"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 8,
+        "question": "The difference between int and Integer is ____________.",
+        "options": [
+          "int is a primitive type; Integer is a class",
+          "int is a class; Integer is a primitive type",
+          "nonexistent; both are primitive types",
+          "nonexistent; both are classes"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 9,
+        "question": "Joining Strings with a plus sign is called ____________.",
+        "options": [
+          "chaining",
+          "concatenation",
+          "parsing",
+          "linking"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 10,
+        "question": "To create a String object, you can use the keyword ____________ before the constructor call, but you are not required to use this format.",
+        "options": [
+          "object",
+          "create",
+          "new",
+          "char"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 11,
+        "question": "The String class replace() method replaces ____________.",
+        "options": [
+          "a String with a character",
+          "one String with another String",
+          "the first occurrence of a character in a String with another character",
+          "every occurrence of a character in a String with another character"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 12,
+        "question": "The first position in a String ____________.",
+        "options": [
+          "must be alphabetic",
+          "must be uppercase",
+          "is position zero",
+          "is ignored by the compareTo() method"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 13,
+        "question": "A String variable name is a ____________.",
+        "options": [
+          "literal",
+          "value",
+          "constant",
+          "reference"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 14,
+        "question": "The method parseInt() converts a(n) ____________.",
+        "options": [
+          "integer to a String",
+          "integer to a Double",
+          "Double to a String",
+          "String to an integer"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": 15,
+        "question": "Suppose that you declare two String objects as:\nString word1 = new String(\"happy\");\nString word2 = new String(\"happy\");\nThe value of word1.equals(word2) is ____________.",
+        "options": [
+          "true",
+          "false",
+          "illegal",
+          "unknown"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 16,
+        "question": "If String myFriend = new String(\"Ginny\");, which of the following has the value 1?",
+        "options": [
+          "myFriend.compareTo(\"Gabby\");",
+          "myFriend.compareTo(\"Gabriella\");",
+          "myFriend.compareTo(\"Ghazala\");",
+          "myFriend.compareTo(\"Hammie\")"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 17,
+        "question": "The term that programmers use to describe objects that cannot be changed is ____________.",
+        "options": [
+          "irrevocable",
+          "nonvolatile",
+          "immutable",
+          "stable"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 18,
+        "question": "Suppose that you create two String objects:\nString name1 = new String(\"Jordan\");\nString name2 = new String(\"Jore\");\nThe expression name1.compareTo(name2) has a value of ____________.",
+        "options": [
+          "true",
+          "false",
+          "-1",
+          "1"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 19,
+        "question": "Suppose that you declare two String objects as:\nString word1 = new String(\"happy\");\nString word2;\nWhen you ask a user to enter a value for word2, and the user types happy, the value of word1 == word2 is ____________.",
+        "options": [
+          "true",
+          "false",
+          "illegal",
+          "unknown"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 20,
+        "question": "The toString() method converts the data type(s) ____________ to a String.",
+        "options": [
+          "char",
+          "char and int",
+          "char, int and float",
+          "char, int, float and double"
+        ],
+        "correctAnswer": 3
+      }
+    ]
+  }
+]
